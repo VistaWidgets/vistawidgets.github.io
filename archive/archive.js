@@ -60,7 +60,7 @@ const characterTemplate   = {
 async function getJSON() {
     if (JSON === undefined) {
         console.log("Global JSON undefined; fetching...")
-        const RESPONSE  = await fetch("archive/archive.json?v=13"); // UPDATE THE NUMBER AFTER EDITING THE JSON! VASTINA IS STUPID!
+        const RESPONSE  = await fetch("archive/archive.json?v=14"); // UPDATE THE NUMBER AFTER EDITING THE JSON! VASTINA IS STUPID!
         JSON            = await RESPONSE.json();
     }
     return JSON;
