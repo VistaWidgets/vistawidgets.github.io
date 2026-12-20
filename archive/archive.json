@@ -49,7 +49,10 @@
             ["Braindontgood", "https://x.com/braindontgood"],
             ["Rubysvn", "https://x.com/rubysvndev"],
             ["ABSTRACTYPaint", "https://x.com/ABSTRACTYPaint"],
-            ["eldin.ca (bsky)", "https://bsky.app/profile/eldin.ca"]
+            ["eldin.ca (bsky)", "https://bsky.app/profile/eldin.ca"],
+            ["Kirbydoll", "https://x.com/Kirbydoll_Z"],
+            ["Drone #4", "https://x.com/computerlings"],
+            ["Jackie", "https://x.com/JK_5556"]
         ],
         "art": {
             "vi_NoContext": [
@@ -78,7 +81,11 @@
                 "nikothesealkin/9.png",
                 "nikothesealkin/10.png",
                 "nikothesealkin/11.png",
-                "nikothesealkin/12.png"
+                "nikothesealkin/12.png",
+                "nikothesealkin/13.png",
+                "nikothesealkin/14.png",
+                "nikothesealkin/15.png",
+                "nikothesealkin/16.png"
             ],
             "Dr_Right2": [
                 "Dr_Right2/1.png",
@@ -92,7 +99,8 @@
             ],
             "CompactD1sk": [
                 "CompactD1sk/1.png",
-                "CompactD1sk/2.png"
+                "CompactD1sk/2.png",
+                "CompactD1sk/3.gif"
             ],
             "Lovevirus": [
                 "Lovevirus/1.jpg",
@@ -140,7 +148,8 @@
                 "Fanitizer/26.jpg",
                 "Fanitizer/27.jpg",
                 "Fanitizer/28.jpg",
-                "Fanitizer/29.png"
+                "Fanitizer/29.png",
+                "Fanitizer/30.jpg"
             ],
             "dinotheawesome": [
                 "dino.jpg"
@@ -153,19 +162,25 @@
                 "blueberyramune/2.png",
                 "blueberyramune/3.png",
                 "blueberyramune/4.jpg",
-                "blueberyramune/nowkiss.gif",
-                "blueberyramune/mii_explainer_nation.webp"
+                "blueberyramune/6.gif",
+                "blueberyramune/5.webp",
+                "blueberyramune/7.jpg",
+                "blueberyramune/8.png"
             ],
             "SuperDave938": [
                 "SuperDave938/1.png",
                 "SuperDave938/2.png",
                 "SuperDave938/3.png",
                 "SuperDave938/4.png",
-                "SuperDave938/bots2.webp"
+                "SuperDave938/5.webp",
+                "SuperDave938/6.png",
+                "SuperDave938/7.png"
             ],
             "THEPRANKSTER413": [
                 "THEPRANKSTER413/1.png",
-                "THEPRANKSTER413/2.jpg"
+                "THEPRANKSTER413/2.jpg",
+                "THEPRANKSTER413/3.png",
+                "THEPRANKSTER413/4.png"
             ],
             "BUBBLE_BOT_RON": [
                 "bubble.png"
@@ -185,6 +200,15 @@
             ],
             "eldin.ca (bsky)": [
                 "eldin.webp"
+            ],
+            "Kirbydoll": [
+                "kirbydoll.png"
+            ],
+            "Drone #4": [
+                "drone.jpeg"
+            ],
+            "Jackie": [
+                "jackie.png"
             ]
         }
     },
