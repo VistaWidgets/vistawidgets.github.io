@@ -60,7 +60,7 @@ const characterTemplate   = {
 async function getJSON() {
     if (JSON === undefined) {
         console.log("Global JSON undefined; fetching...")
-        const RESPONSE  = await fetch("archive/archive.json?v=12");
+        const RESPONSE  = await fetch("archive/archive.json?v=13"); // UPDATE THE NUMBER AFTER EDITING THE JSON! VASTINA IS STUPID!
         JSON            = await RESPONSE.json();
     }
     return JSON;
@@ -294,7 +294,7 @@ async function fanartHandlr() {
 }
 
 async function renderHandlr() {
-    var rendersCount = 45;
+    var rendersCount = 56;
     for (r = 1; r <= rendersCount; r++) {
         var img = document.createElement("img");
         img.src = d.renders + r + ".png";
