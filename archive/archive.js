@@ -12,6 +12,15 @@ const d = {
     misc:       archive + "misc/",
 }
 
+// Background of the Month
+
+const BackgroundToday = new Date();
+const BackgroundMonth = BackgroundToday.getMonth(); // 0 to 11
+
+const MonthBackground = `url("assets/backgrounds/${BackgroundMonth}.png")`;
+
+document.body.style.setProperty("--month-bg", MonthBackground);
+
 // DISCLAIMER:
 // panels are dated by their Current Epoch Unix Timestamp!
 

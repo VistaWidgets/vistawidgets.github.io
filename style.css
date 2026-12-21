@@ -11,7 +11,8 @@
     src: url(assets/font/rosetta.woff);
 }
 body {
-    background: url("assets/windowsvista.png");
+    --month-bg: url("assets/windowsvista.png"); /* fallback */
+    background: var(--month-bg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
